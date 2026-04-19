@@ -1,0 +1,104 @@
+.comments-container {
+  width: 85%;
+  padding-bottom: 50px;
+  margin-top: 30px;
+}
+
+@media screen and (min-width: 768px) {
+  .comments-container {
+    max-width: 1000px;
+  }
+}
+
+.comments-title {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+.name-input {
+  color: #1e293b;
+  font-family: 'Roboto';
+  font-size: 16px;
+  height: 36px;
+  width: 40%;
+  border: none;
+  border-bottom: 0.5px solid #cbd5e1;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.comment-text-input {
+  color: #1e293b;
+  font-family: 'Roboto';
+  font-size: 16px;
+  width: 50%;
+  border: none;
+  border-bottom: 0.5px solid #cbd5e1;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.comment-button {
+  align-self: flex-start;
+  color: #ffffff;
+  background-color: #1976d2;
+  font-family: 'Roboto';
+  font-size: 16px;
+  border: none;
+  padding: 10px 16px;
+  margin-top: 10px;
+  margin-bottom: 24px;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+}
+
+.comments-list {
+  padding-left: 0;
+  list-style-type: none;
+}
+
+/* Add these styles to your existing CSS file */
+
+.comments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.search-input {
+  height: 36px;
+  width: 240px;
+  padding: 8px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #1e293b;
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 768px) {
+  .comments-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+}
